@@ -10,9 +10,9 @@
 
 | | Focus | Open work |
 |---|---|---|
-| **Research** | Research operations, synthetic-user research, evidence-based decisions | [synthetic-to-validated](https://github.com/mayanknext/synthetic-to-validated) |
+| **Research** | Research operations, synthetic-user research, evidence-based decisions | [synthetic-to-validated](https://github.com/mayanknext/synthetic-to-validated) · [ux-research-prompt-library](https://github.com/mayanknext/ux-research-prompt-library) |
 | **Design** | Design thinking at org scale, human–AI interaction | [design-thinking-os](https://github.com/mayanknext/design-thinking-os) · [human-ai-patterns](https://github.com/mayanknext/human-ai-patterns) |
-| **AI** | Multi-agent research workflows, voice agents, self-hosted AI | [ai-research-agents](https://github.com/mayanknext/ai-research-agents) |
+| **AI** | Multi-agent research workflows, voice agents, self-hosted AI | [ai-research-agents](https://github.com/mayanknext/ai-research-agents) · [voice-agent-ux](https://github.com/mayanknext/voice-agent-ux) · [awesome-ai-ux-research](https://github.com/mayanknext/awesome-ai-ux-research) |
 | **Leadership** | Building and scaling research teams, exec reporting | [research-leadership-playbook](https://github.com/mayanknext/research-leadership-playbook) |
 
 #### Frameworks I've created
