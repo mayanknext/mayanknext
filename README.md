@@ -1,16 +1,16 @@
 ### Mayank Tiwari
 
-**Research × Design × AI — I build the research systems, design frameworks and AI tooling that help organisations make better product decisions.**
+**Research × AI × Design — I build the research systems, design frameworks and AI tooling that help organisations make better product decisions.**
 
 18+ years leading UX research and design across enterprise SaaS, supply chain, pharma, analytics and fintech · built research functions from scratch · 20 US patents · author · PhD scholar.
 
 ---
 
-#### 🔬 Research · 🎨 Design · 🤖 AI
+#### 🔬 Research · 🤖 AI · 🎨 Design
 
 | | Focus | Open work |
 |---|---|---|
-| **Research** | Research operations, synthetic-user research, evidence-based decisions | [synthetic-to-validated](https://github.com/mayanknext/synthetic-to-validated) · [signal-intelligence-framework](https://github.com/mayanknext/signal-intelligence-framework) |
+| **Research** | Research operations, synthetic-user research, evidence-based decisions | [synthetic-to-validated](https://github.com/mayanknext/synthetic-to-validated) |
 | **Design** | Design thinking at org scale, human–AI interaction | [design-thinking-os](https://github.com/mayanknext/design-thinking-os) · [human-ai-patterns](https://github.com/mayanknext/human-ai-patterns) |
 | **AI** | Multi-agent research workflows, voice agents, self-hosted AI | [ai-research-agents](https://github.com/mayanknext/ai-research-agents) |
 | **Leadership** | Building and scaling research teams, exec reporting | [research-leadership-playbook](https://github.com/mayanknext/research-leadership-playbook) |
