@@ -16,7 +16,7 @@
 | **Leadership** | Building and scaling research teams, exec reporting | [research-leadership-playbook](https://github.com/mayanknext/research-leadership-playbook) |
 
 #### Frameworks I've created
-**Synthetic-to-Validated (S2V)** · **DTOS** · **AIR** · **DRIFT** · **TTFV** · **Signal Intelligence**
+**Synthetic-to-Validated (S2V)** · **DTOS** · **AIR** · **DRIFT** · **TTFV**
 
 #### Currently exploring
 Synthetic-user validity · human-in-the-loop UX for agentic AI · AI-augmented research operations
